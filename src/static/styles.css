@@ -1,3 +1,4 @@
+
 /* Color palette */
 :root {
   /* Primary colors */
@@ -666,9 +667,9 @@ footer {
 }
 
 .announcement-banner {
-  background-color: #4caf50;
+  background-color: var(--success);
   color: white;
   text-align: center;
   padding: 15px;
   font-weight: bold;
-} 
+}
